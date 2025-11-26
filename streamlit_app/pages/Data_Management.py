@@ -1,9 +1,12 @@
 import streamlit as st
 import pandas as pd
 from datetime import datetime
-from streamlit_app.utils import data_manager
 import os
+import sys
 import zipfile
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+from utils import data_manager
 
 BACKUP_DIR = "backups"
 
