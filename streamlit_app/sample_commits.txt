@@ -1,0 +1,23 @@
+feat(ui): scaffold Streamlit app and port data/calculation utils
+- Initializes the main `app.py` and page structure for the Streamlit application.
+- Creates `utils/data_manager.py` and `utils/calculations.py`, porting over the exact logic from the CLI application to preserve business rules.
+- Adds `requirements.txt` for the new web-based dependencies.
+
+feat(data): seed initial transaction and budget data
+- Creates `data/transactions.json` with 20 sample transactions.
+- Creates `data/budgets.json` with sample monthly budgets.
+- This provides a realistic starting point for testing and demoing the app.
+
+feat(ui): implement transaction and budget management pages
+- Creates `pages/2_Add_Transaction.py` to wrap the `add_transaction()` CLI logic in a Streamlit form.
+- Creates `pages/3_View_Transactions.py` to display transactions in a dataframe with filters and edit/delete functionality.
+- Creates `pages/4_Budgets.py` to manage budgets with progress bars, wrapping `add_budget()` and `view_budgets()`.
+
+feat(ui): build analytics, dashboard, and alerts pages
+- Creates `pages/1_Dashboard.py` to provide a high-level overview of finances.
+- Creates `pages/5_Analytics.py` with charts for spending, savings rate, and financial health score.
+- Creates `pages/6_Alerts.py` to display budget and large transaction warnings, wrapping logic from the smart assistant.
+
+docs: add README and CLI-to-UI mapping document
+- Creates `README.md` with detailed setup and run instructions for the Streamlit app.
+- Creates `docs/mapping.md` to provide traceability from original CLI functions to the new Streamlit UI components, fulfilling a key project requirement.

@@ -1,0 +1,339 @@
+# File: streamlit_app/app.py
+import streamlit as st
+
+# Page configuration
+st.set_page_config(
+    page_title="Personal Finance Tracker",
+    page_icon="💰",
+    layout="wide",
+    initial_sidebar_state="expanded"
+)
+
+st.sidebar.title("💰 Finance Tracker")
+st.sidebar.markdown("---")
+
+# The actual pages are in the 'pages' directory.
+# Streamlit automatically handles multi-page apps based on files in 'pages/'.
+# We just need a main app.py that sets the context.
+
+st.title("Welcome to Personal Finance Tracker! 💰")
+st.markdown(
+    """
+    Use the sidebar to navigate through the different sections of the application.
+    """
+)
+streamlit
+pandas
+plotly
+python-dateutil
+altair
+# Personal Finance Tracker - Streamlit App
+
+This is a Streamlit web application for tracking your personal finances, converted from a CLI application.
+
+## How to Run
+
+1.  **Create a virtual environment:**
+    ```bash
+    python -m venv .venv
+    ```
+
+2.  **Activate the virtual environment:**
+    - On Windows:
+        ```bash
+        .venv\\Scripts\\activate
+        ```
+    - On macOS/Linux:
+        ```bash
+        source .venv/bin/activate
+        ```
+
+3.  **Install the required packages:**
+    ```bash
+    pip install -r streamlit_app/requirements.txt
+    ```
+
+4.  **Run the Streamlit app:**
+    ```bash
+    streamlit run streamlit_app/app.py
+    ```
+
+The app will open in your web browser.
+
+## Project Structure
+
+- `streamlit_app/app.py`: Main entry point for the Streamlit app.
+- `streamlit_app/pages/`: Contains the different pages of the application.
+- `streamlit_app/utils/`: Contains data manager and calculation logic, preserving the original business rules.
+- `streamlit_app/data/`: Contains the JSON data files for transactions, budgets, and settings.
+- `streamlit_app/docs/`: Contains documentation for the project.
+- `streamlit_app/requirements.txt`: Lists the Python dependencies.
+# File: streamlit_app/data/budgets.json
+{
+  "Food": 20000,
+  "Transport": 10000,
+  "Shopping": 15000,
+  "Bills": 10000,
+  "Entertainment": 5000,
+  "Health": 5000,
+  "Other Expense": 5000
+}
+# File: streamlit_app/data/settings.json
+{
+  "currency": "Rs"
+}
+# File: streamlit_app/data/transactions.json
+[
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+        "date": "2025-11-01",
+        "type": "income",
+        "category": "Salary",
+        "amount": 500000,
+        "description": "Monthly Salary"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d480",
+        "date": "2025-11-02",
+        "type": "expense",
+        "category": "Food",
+        "amount": 1500,
+        "description": "Groceries"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d482",
+        "date": "2025-11-05",
+        "type": "expense",
+        "category": "Shopping",
+        "amount": 3000,
+        "description": "New shoes"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d483",
+        "date": "2025-11-06",
+        "type": "expense",
+        "category": "Bills",
+        "amount": 2500,
+        "description": "Electricity bill"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d484",
+        "date": "2025-11-08",
+        "type": "expense",
+        "category": "Entertainment",
+        "amount": 1200,
+        "description": "Movie tickets"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d485",
+        "date": "2025-11-10",
+        "type": "expense",
+        "category": "Health",
+        "amount": 800,
+        "description": "Pharmacy"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d486",
+        "date": "2025-11-12",
+        "type": "income",
+        "category": "Freelance",
+        "amount": 50000,
+        "description": "Web design project"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d487",
+        "date": "2025-11-14",
+        "type": "expense",
+        "category": "Food",
+        "amount": 2000,
+        "description": "Dinner with friends"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d488",
+        "date": "2025-11-15",
+        "type": "expense",
+        "category": "Other Expense",
+        "amount": 300,
+        "description": "Coffee"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d489",
+        "date": "2025-10-15",
+        "type": "expense",
+        "category": "Shopping",
+        "amount": 10000,
+        "description": "Last month clothes"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d490",
+        "date": "2025-10-01",
+        "type": "income",
+        "category": "Salary",
+        "amount": 500000,
+        "description": "Last month salary"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d491",
+        "date": "2025-11-18",
+        "type": "expense",
+        "category": "Bills",
+        "amount": 1500,
+        "description": "Internet bill"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d492",
+        "date": "2025-11-20",
+        "type": "expense",
+        "category": "Transport",
+        "amount": 700,
+        "description": "Uber"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d493",
+        "date": "2025-11-21",
+        "type": "expense",
+        "category": "Food",
+        "amount": 900,
+        "description": "Lunch"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d494",
+        "date": "2025-11-22",
+        "type": "income",
+        "category": "Investment",
+        "amount": 20000,
+        "description": "Stock dividend"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d495",
+        "date": "2025-11-23",
+        "type": "expense",
+        "category": "Entertainment",
+        "amount": 2500,
+        "description": "Concert"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d496",
+        "date": "2025-11-24",
+        "type": "expense",
+        "category": "Health",
+        "amount": 1200,
+        "description": "Dentist check-up"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d497",
+        "date": "2025-11-25",
+        "type": "expense",
+        "category": "Shopping",
+        "amount": 4000,
+        "description": "Electronics"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d498",
+        "date": "2025-11-26",
+        "type": "income",
+        "category": "Gift",
+        "amount": 5000,
+        "description": "Birthday gift"
+    },
+    {
+        "id": "7d1fb976-7591-4d6c-bf30-a34919e44767",
+        "date": "2025-11-11",
+        "type": "expense",
+        "category": "Shopping",
+        "amount": 600000,
+        "description": "saman home"
+    },
+    {
+        "id": "b6c6d279-736c-40d9-9bb4-7c6770b9c830",
+        "date": "2025-11-23",
+        "type": "income",
+        "category": "Freelance",
+        "amount": 700000000000,
+        "description": "koro ka kam"
+    }
+]
+# File: streamlit_app/docs/cli_mapping.md
+# CLI Function to Streamlit Component Mapping
+
+This document provides a traceability map between the original CLI functions and their corresponding implementations or wrappers within the Streamlit web application. This ensures adherence to the strict requirement of preserving CLI logic while adapting the I/O layer for Streamlit.
+
+---
+
+## `finance_tracker/utils/data_manager.py` (CLI Original)
+
+**Description:** Core data persistence and loading/saving functions.
+**Mapped to Streamlit:** `streamlit_app/utils/data_manager.py` (exact copy with `DATA_DIR` adjusted). All other Streamlit components import and use this `data_manager`.
+
+---
+
+## `features/transactions/transactions.py` (CLI Original)
+
+| CLI Function (`transactions.py`) | Streamlit Wrapper (`cli_logic_wrapper.py`) | Streamlit Page/Component | Notes |
+| :------------------------------- | :----------------------------------------- | :----------------------- | :---- |
+| `add_transaction()`              | `wrap_add_transaction()`                   | `pages/2_Add_Transaction.py` | Wrapped function takes inputs as parameters and returns status/message. |
+| `list_transactions()`            | `wrap_list_transactions()`                 | `pages/1_Dashboard.py` <br> `pages/3_View_Transactions.py` | Wrapped function returns list of transactions and summary data. |
+
+---
+
+## `features/budgets/budgets.py` (CLI Original)
+
+| CLI Function (`budgets.py`)    | Streamlit Wrapper (`cli_logic_wrapper.py`) | Streamlit Page/Component | Notes |
+| :------------------------------- | :----------------------------------------- | :----------------------- | :---- |
+| `add_budget()`                   | `wrap_add_budget()`                        | `pages/4_Budgets.py` | Wrapped function takes inputs as parameters and returns status/message. <br>**Note:** CLI's budget storage is per-category, not month-specific. UI will reflect this limitation. |
+| `load_monthly_transactions()`    | `wrap_load_monthly_transactions()`         | `utils/calculations.py` <br> `cli_logic_wrapper.py` (internal use) | Wrapped function returns monthly expenses. Used by `wrap_view_budgets` and analytics helpers. |
+| `view_budgets()`                 | `wrap_view_budgets()`                      | `utils/calculations.py` (via `get_budget_summary_for_month`) <br> `pages/1_Dashboard.py` <br> `pages/4_Budgets.py` | Wrapped function returns budget data, overall summary, and over-budget categories. |
+| `budget_menu()`                  | N/A (CLI menu loop)                        | `app.py` (Sidebar Navigation) | Replaced by Streamlit's multi-page navigation. |
+
+---
+
+## `features/smart_assistant/assistant.py` (CLI Original)
+
+| CLI Function (`assistant.py`)    | Streamlit Wrapper (`cli_logic_wrapper.py`) | Streamlit Page/Component | Notes |
+| :------------------------------- | :----------------------------------------- | :----------------------- | :---- |
+| `get_month_days()`               | `wrap_get_month_days()`                    | `cli_logic_wrapper.py` (internal use) | Pure logic function, directly wrapped and used internally. |
+| `daily_financial_check()`        | `wrap_daily_financial_check()`             | `pages/1_Dashboard.py` <br> `pages/6_Alerts.py` | Wrapped function returns overview data and list of alerts. |
+| `smart_recommendations()`        | `wrap_smart_recommendations()`             | `pages/6_Alerts.py` | CLI stub, wrapped to return "under development" message. |
+| `spending_alerts_system()`       | `wrap_spending_alerts_system()`            | `pages/6_Alerts.py` | CLI stub, wrapped to return "under development" message. |
+| `savings_opportunities()`        | `wrap_savings_opportunities()`             | `pages/6_Alerts.py` | CLI stub, wrapped to return "under development" message. |
+| `set_financial_goals()`          | `wrap_set_financial_goals()`               | `pages/6_Alerts.py` | CLI stub, wrapped to return "under development" message. |
+| `track_financial_goals()`        | `wrap_track_financial_goals()`             | `pages/6_Alerts.py` | CLI stub, wrapped to return "under development" message. |
+| `smart_assistant_menu()`         | N/A (CLI menu loop)                        | `app.py` (Sidebar Navigation) | Replaced by Streamlit's multi-page navigation. |
+
+---
+
+## `features/data_management/data.py` (CLI Original)
+
+| CLI Function (`data.py`)         | Streamlit Wrapper (`cli_logic_wrapper.py`) | Streamlit Page/Component | Notes |
+| :------------------------------- | :----------------------------------------- | :----------------------- | :---- |
+| `export_transactions()`          | `wrap_export_transactions()`               | `pages/7_Settings.py` | Wrapped function takes format as parameter and returns file content/metadata. |
+| `export_monthly_report()`        | `wrap_export_monthly_report()`             | `pages/7_Settings.py` | CLI stub, wrapped to return "under development" message. |
+| `import_transactions()`          | `wrap_import_transactions()`               | `pages/7_Settings.py` | CLI stub, wrapped to return "under development" message (with detailed conflict report in `cli_logic_wrapper.py`). |
+| `backup_data()`                  | `wrap_backup_data()`                       | `pages/7_Settings.py` | CLI stub, wrapped to return "under development" message. |
+| `restore_data()`                 | `wrap_restore_data()`                      | `pages/7_Settings.py` | CLI stub, wrapped to return "under development" message. |
+| `validate_data()`                | `wrap_validate_data()`                     | `pages/7_Settings.py` | CLI stub, wrapped to return "under development" message. |
+| `data_management_menu()`         | N/A (CLI menu loop)                        | `app.py` (Sidebar Navigation) | Replaced by Streamlit's multi-page navigation. |
+
+---
+
+## `main.py` (CLI Original)
+
+**Description:** Main CLI entry point, menu handling, and dispatch.
+**Mapped to Streamlit:** `app.py` (main entry for Streamlit), `app.py` (Sidebar Navigation). CLI logic for `subprocess.run(["streamlit", "run", ...])` is removed as this *is* the Streamlit app.
+
+---
+
+## New Streamlit-Specific Components/Helpers
+
+| Streamlit File/Function               | Purpose                                      | Notes |
+| :------------------------------------ | :------------------------------------------- | :---- |
+| `streamlit_app/utils/calculations.py` | Extracts and centralizes calculation logic. | Calls functions from `cli_logic_wrapper.py` for raw data. |
+| `get_financial_summary()`             | Dashboard/Analytics summary                  | Extracts logic from `list_transactions`. |
+| `get_budget_summary_for_month()`      | Budget page summary                          | Extracts logic from `view_budgets`. |
+| `get_transactions_dataframe()`        | Analytics/Display helper                     | Converts raw transaction list to DataFrame. |
+| `get_monthly_spending_by_category_for_analytics()` | Analytics helper                     | Uses `wrap_load_monthly_transactions`. |
+| `get_monthly_income_by_source_for_analytics()` | Analytics helper                     | Uses `data_manager.load_transactions`. |
+| `get_total_balance()`                 | Dashboard/Analytics total balance            | Uses `get_financial_summary`. |
+| `streamlit_app/utils/helpers.py`      | UI formatting helpers                        | `from_paisa_for_display()`, `display_currency()`. |
+| `streamlit_app/utils/data_manager.py` | Extended `data_manager` for CRUD             | Adds `delete_transaction_by_id()`, `update_transaction()` for Streamlit UI. |
+# File: streamlit_app/pages/1_Dashboard.py

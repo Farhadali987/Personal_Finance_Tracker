@@ -1,0 +1,170 @@
+[
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+        "date": "2025-11-01",
+        "type": "income",
+        "category": "Salary",
+        "amount": 500000,
+        "description": "Monthly Salary"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d480",
+        "date": "2025-11-02",
+        "type": "expense",
+        "category": "Food",
+        "amount": 1500,
+        "description": "Groceries"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d482",
+        "date": "2025-11-05",
+        "type": "expense",
+        "category": "Shopping",
+        "amount": 3000,
+        "description": "New shoes"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d483",
+        "date": "2025-11-06",
+        "type": "expense",
+        "category": "Bills",
+        "amount": 2500,
+        "description": "Electricity bill"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d484",
+        "date": "2025-11-08",
+        "type": "expense",
+        "category": "Entertainment",
+        "amount": 1200,
+        "description": "Movie tickets"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d485",
+        "date": "2025-11-10",
+        "type": "expense",
+        "category": "Health",
+        "amount": 800,
+        "description": "Pharmacy"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d486",
+        "date": "2025-11-12",
+        "type": "income",
+        "category": "Freelance",
+        "amount": 50000,
+        "description": "Web design project"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d487",
+        "date": "2025-11-14",
+        "type": "expense",
+        "category": "Food",
+        "amount": 2000,
+        "description": "Dinner with friends"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d488",
+        "date": "2025-11-15",
+        "type": "expense",
+        "category": "Other Expense",
+        "amount": 300,
+        "description": "Coffee"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d489",
+        "date": "2025-10-15",
+        "type": "expense",
+        "category": "Shopping",
+        "amount": 10000,
+        "description": "Last month clothes"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d490",
+        "date": "2025-10-01",
+        "type": "income",
+        "category": "Salary",
+        "amount": 500000,
+        "description": "Last month salary"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d491",
+        "date": "2025-11-18",
+        "type": "expense",
+        "category": "Bills",
+        "amount": 1500,
+        "description": "Internet bill"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d492",
+        "date": "2025-11-20",
+        "type": "expense",
+        "category": "Transport",
+        "amount": 700,
+        "description": "Uber"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d493",
+        "date": "2025-11-21",
+        "type": "expense",
+        "category": "Food",
+        "amount": 900,
+        "description": "Lunch"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d494",
+        "date": "2025-11-22",
+        "type": "income",
+        "category": "Investment",
+        "amount": 20000,
+        "description": "Stock dividend"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d495",
+        "date": "2025-11-23",
+        "type": "expense",
+        "category": "Entertainment",
+        "amount": 2500,
+        "description": "Concert"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d496",
+        "date": "2025-11-24",
+        "type": "expense",
+        "category": "Health",
+        "amount": 1200,
+        "description": "Dentist check-up"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d497",
+        "date": "2025-11-25",
+        "type": "expense",
+        "category": "Shopping",
+        "amount": 4000,
+        "description": "Electronics"
+    },
+    {
+        "id": "f47ac10b-58cc-4372-a567-0e02b2c3d498",
+        "date": "2025-11-26",
+        "type": "income",
+        "category": "Gift",
+        "amount": 5000,
+        "description": "Birthday gift"
+    },
+    {
+        "id": "7d1fb976-7591-4d6c-bf30-a34919e44767",
+        "date": "2025-11-11",
+        "type": "expense",
+        "category": "Shopping",
+        "amount": 600000,
+        "description": "saman home"
+    },
+    {
+        "id": "b6c6d279-736c-40d9-9bb4-7c6770b9c830",
+        "date": "2025-11-23",
+        "type": "income",
+        "category": "Freelance",
+        "amount": 700000000000,
+        "description": "koro ka kam"
+    }
+]

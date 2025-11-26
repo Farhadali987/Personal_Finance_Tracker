@@ -1,0 +1,9 @@
+2025-11-22,Expense,Food,2000000,meat
+2025-11-22,Income,Salary,500000000,python project
+2025-11-22,Expense,Food,500000,hotal
+2025-11-22,Expense,Health,500000,python
+2025-11-22,Expense,Health,500000,python
+2025-11-22,Expense,Shopping,500000,Jarvis
+2025-11-22,Income,Salary,50000000,data scinece
+2025-11-26,income,Salary,8000000,monthly
+2025-11-26,expense,Shopping,2000000,monthly home
